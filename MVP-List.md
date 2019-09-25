@@ -1,4 +1,4 @@
-## Large is an online publishing platform that allows members to publish short writeups that liked by readers a post by using the clap feature.  
+# ## Large is an online publishing platform that allows members to publish short writeups that liked by readers a post by using the clap feature.  
 
 ###  **************1. Hosting on Heroku (10/01/2019)**************
 
