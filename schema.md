@@ -1,3 +1,7 @@
-**## Database Schema**
+## **Database Schema**
 
-***
+*
+### **USERS**
+
+*
+
