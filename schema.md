@@ -8,8 +8,8 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
-| created_at      | datetime  | null                      |
-| updated_at      | datetime  | null                      |
+| created_at      | datetime  | not null                      |
+| updated_at      | datetime  | not null                      |
 
 * index on username, unique: true
 * index on email, unique: true
@@ -20,6 +20,20 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | body        | text      | not null, indexed, unique |
-| author_id   | string    | not null, indexed, unique |
-| created_at  | datetime  | null                      |
-| updated_at  | datetime  | null                      |
+| comment     | text      | not null, indexed, unique |
+| category    | string    | not null, indexed, unique |
+| author_id   | integer   | not null, indexed, unique |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+
+### **Likes**
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| user_id     | integer   | not null, indexed, unique |
+| writeup_id  | integer   | not null, indexed, unique |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+
+* joins table connecting user_id and writeup_id
+* index on [:writeup_id, :user_id], unique: true
