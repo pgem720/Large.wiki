@@ -27,7 +27,7 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
-### **LIKES**
+### **LIKES & COMMENTS**
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
