@@ -19,6 +19,7 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
+| title       | text      | not null, indexed, unique |
 | body        | text      | not null, indexed, unique |
 | comment     | text      | not null, indexed, unique |
 | category    | string    | not null, indexed, unique |
