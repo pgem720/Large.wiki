@@ -5,12 +5,14 @@
     writeups: {
       1: {
         id: 1,
-        body: "10 Questions to ask yourself again..and again",
+        title: "10 Questions to ask yourself again..and again",
+        body: "Self reflection is key to your happiness...",
         authorId: 11,
       },
       2: {
         id: 2,
-        body: "Javascript for dummies",
+        title: "Javascript for dummies",
+        body: "Hardwork pays triple....",
         authorId: 25,
       },
       3: {
