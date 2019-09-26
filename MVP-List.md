@@ -8,13 +8,14 @@
 * Users can't use features without logging in (create or like a write-up)
 
 ### 3. Authors (10/04/2019, 2 days)
-* Logged in authors can publish a write-up (with/out images)
+* Logged in authors can publish a write-up (with images, video, links)
 * Logged in authors can edit existing write-ups
-* Logged in readers can view a list of featured write-ups 
+* Logged in paid readers can view a list of featured write-ups 
 
 ### 4. Likes (10/6/2019, 2 days)
-* Logged in readers can 'like' a write-up using the clap icon
+* Logged in paid readers can 'like' a write-up using the clap icon
 * The clap count is displayed for each clap (depending on how long the reader pushes the clap icon)
+* Logged in paid readers can 'comment' on a write-up
 
 ### 5. Write-ups (10/8/2019, 1 day)
 * Published write-ups show read time and post date
