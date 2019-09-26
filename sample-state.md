@@ -35,12 +35,12 @@
     writeupLikes&Comments: {
       10: {
         likerId: 11,
-        chirpId: 1,
+        writeupId: 2,
         commentId: 
       },
       11: {
         likerId: 25,
-        chirpId: 1,
+        writeupId: 1,
         commentId:  
       },
     }
