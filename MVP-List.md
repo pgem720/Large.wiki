@@ -12,10 +12,12 @@
 * Logged in authors can edit existing write-ups
 * Logged in paid readers can view a list of write-ups 
 
-### 4. Likes & Comments (10/6/2019, 2 days)
+### 4. Likes (10/6/2019, 2 days)
 * Logged in paid readers can 'like' a write-up using the clap icon
 * The clap count is displayed for each clap (depending on how long the reader pushes the clap icon)
 * Logged in paid readers can 'comment' on a write-up
+
+### 5. Comments
 
 ### 5. Write-ups (10/8/2019, 1 day)
 * Published write-ups show read time and post date
