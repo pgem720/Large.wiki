@@ -15,7 +15,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-### **WRITE-UPS**
+### **STORIES**
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
@@ -27,7 +27,7 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
-### **LIKES & COMMENTS**
+### **LIKES**
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
@@ -36,5 +36,15 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
-* joins table connecting user_id and writeup_id
 * index on [:writeup_id, :user_id], unique: true
+
+### **COMMENTS**
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| user_id     | integer   | not null, indexed, unique |
+| writeup_id  | integer   | not null, indexed, unique |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+
+
